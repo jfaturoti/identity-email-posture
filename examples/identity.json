@@ -1,0 +1,1189 @@
+{
+ "org": "Example Health",
+ "as_of": "2026-12-28",
+ "users": [
+  {
+   "id": "avery.e00",
+   "upn": "avery.e00@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E000",
+   "mfa": [
+    "passkey",
+    "push"
+   ],
+   "last_sign_in": "2026-12-20",
+   "created": "2023-01-15",
+   "admin_roles": [
+    "Global Administrator"
+   ],
+   "daily_account": false
+  },
+  {
+   "id": "blake.e01",
+   "upn": "blake.e01@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E001",
+   "mfa": [
+    "fido2"
+   ],
+   "last_sign_in": "2026-12-21",
+   "created": "2023-01-15",
+   "admin_roles": [
+    "Exchange Administrator"
+   ]
+  },
+  {
+   "id": "casey.e02",
+   "upn": "casey.e02@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E002",
+   "mfa": [
+    "passkey",
+    "push"
+   ],
+   "last_sign_in": "2026-12-22",
+   "created": "2023-01-15",
+   "admin_roles": [
+    "Exchange Administrator"
+   ]
+  },
+  {
+   "id": "devon.e03",
+   "upn": "devon.e03@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E003",
+   "mfa": [
+    "fido2"
+   ],
+   "last_sign_in": "2026-12-23",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "emery.e04",
+   "upn": "emery.e04@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E004",
+   "mfa": [
+    "passkey",
+    "push"
+   ],
+   "last_sign_in": "2026-12-24",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "finley.e05",
+   "upn": "finley.e05@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E005",
+   "mfa": [
+    "fido2"
+   ],
+   "last_sign_in": "2026-12-25",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "gray.e06",
+   "upn": "gray.e06@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E006",
+   "mfa": [
+    "passkey",
+    "push"
+   ],
+   "last_sign_in": "2026-12-26",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "harper.e07",
+   "upn": "harper.e07@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E007",
+   "mfa": [
+    "fido2"
+   ],
+   "last_sign_in": "2026-12-27",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "indigo.e08",
+   "upn": "indigo.e08@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E008",
+   "mfa": [
+    "passkey",
+    "push"
+   ],
+   "last_sign_in": "2026-12-20",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "jordan.e09",
+   "upn": "jordan.e09@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E009",
+   "mfa": [
+    "fido2"
+   ],
+   "last_sign_in": "2026-12-21",
+   "created": "2023-01-15",
+   "admin_roles": [
+    "User Administrator"
+   ],
+   "daily_account": true
+  },
+  {
+   "id": "kai.e10",
+   "upn": "kai.e10@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E010",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-22",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "logan.e11",
+   "upn": "logan.e11@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E011",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-23",
+   "created": "2023-01-15",
+   "admin_roles": [
+    "User Administrator"
+   ],
+   "daily_account": true
+  },
+  {
+   "id": "morgan.e12",
+   "upn": "morgan.e12@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E012",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-24",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "noel.e13",
+   "upn": "noel.e13@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E013",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-25",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "oakley.e14",
+   "upn": "oakley.e14@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E014",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-26",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "parker.e15",
+   "upn": "parker.e15@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E015",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-27",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "quinn.e16",
+   "upn": "quinn.e16@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E016",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-20",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "reese.e17",
+   "upn": "reese.e17@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E017",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-21",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "river.e18",
+   "upn": "river.e18@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E018",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-22",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "rowan.e19",
+   "upn": "rowan.e19@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E019",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-23",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "sage.e20",
+   "upn": "sage.e20@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E020",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-24",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "skyler.e21",
+   "upn": "skyler.e21@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E021",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-25",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "tatum.e22",
+   "upn": "tatum.e22@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E022",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-26",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "val.e23",
+   "upn": "val.e23@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E023",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-27",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "wren.e24",
+   "upn": "wren.e24@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E024",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-20",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "ash.e25",
+   "upn": "ash.e25@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E025",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-21",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "bay.e26",
+   "upn": "bay.e26@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E026",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-22",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "cam.e27",
+   "upn": "cam.e27@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E027",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-23",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "drew.e28",
+   "upn": "drew.e28@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E028",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-24",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "eden.e29",
+   "upn": "eden.e29@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E029",
+   "mfa": [
+    "push"
+   ],
+   "last_sign_in": "2026-12-25",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "frankie.e30",
+   "upn": "frankie.e30@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E030",
+   "mfa": [
+    "sms"
+   ],
+   "last_sign_in": "2026-12-26",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "glen.e31",
+   "upn": "glen.e31@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E031",
+   "mfa": [
+    "sms"
+   ],
+   "last_sign_in": "2026-12-27",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "hollis.e32",
+   "upn": "hollis.e32@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E032",
+   "mfa": [
+    "sms"
+   ],
+   "last_sign_in": "2026-12-20",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "jules.e33",
+   "upn": "jules.e33@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E033",
+   "mfa": [
+    "sms"
+   ],
+   "last_sign_in": "2026-12-21",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "kendall.e34",
+   "upn": "kendall.e34@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E034",
+   "mfa": [
+    "sms"
+   ],
+   "last_sign_in": "2026-12-22",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "lane.e35",
+   "upn": "lane.e35@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E035",
+   "mfa": [
+    "sms"
+   ],
+   "last_sign_in": "2026-12-23",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "marlo.e36",
+   "upn": "marlo.e36@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E036",
+   "mfa": [],
+   "last_sign_in": "2026-12-24",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "nico.e37",
+   "upn": "nico.e37@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E037",
+   "mfa": [],
+   "last_sign_in": "2026-07-01",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "onyx.e38",
+   "upn": "onyx.e38@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E038",
+   "mfa": [],
+   "last_sign_in": "2026-07-01",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "peyton.e39",
+   "upn": "peyton.e39@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "hr_id": "E039",
+   "mfa": [],
+   "last_sign_in": "2026-12-27",
+   "created": "2023-01-15"
+  },
+  {
+   "id": "contractor00",
+   "upn": "contractor00@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "end_date": "2027-06-30",
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor01",
+   "upn": "contractor01@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "end_date": "2027-06-30",
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor02",
+   "upn": "contractor02@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "end_date": null,
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor03",
+   "upn": "contractor03@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "end_date": "2026-10-31",
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor04",
+   "upn": "contractor04@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "end_date": "2027-06-30",
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01",
+   "admin_roles": [
+    "SharePoint Administrator"
+   ]
+  },
+  {
+   "id": "contractor05",
+   "upn": "contractor05@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "end_date": null,
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor06",
+   "upn": "contractor06@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "end_date": "2026-10-31",
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor07",
+   "upn": "contractor07@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "sms"
+   ],
+   "end_date": "2027-06-30",
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor08",
+   "upn": "contractor08@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [
+    "sms"
+   ],
+   "end_date": null,
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "contractor09",
+   "upn": "contractor09@example-health.test",
+   "type": "contractor",
+   "enabled": true,
+   "mfa": [],
+   "end_date": "2027-06-30",
+   "last_sign_in": "2026-12-22",
+   "created": "2025-03-01"
+  },
+  {
+   "id": "partner00",
+   "upn": "partner00_vendor.test#EXT#",
+   "type": "partner",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "sponsor": "finley.e05",
+   "last_sign_in": "2026-12-10",
+   "created": "2025-09-01"
+  },
+  {
+   "id": "partner01",
+   "upn": "partner01_vendor.test#EXT#",
+   "type": "partner",
+   "enabled": true,
+   "mfa": [],
+   "sponsor": "finley.e05",
+   "last_sign_in": "2026-12-10",
+   "created": "2025-09-01"
+  },
+  {
+   "id": "partner02",
+   "upn": "partner02_vendor.test#EXT#",
+   "type": "partner",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "sponsor": null,
+   "last_sign_in": "2026-12-10",
+   "created": "2025-09-01"
+  },
+  {
+   "id": "partner03",
+   "upn": "partner03_vendor.test#EXT#",
+   "type": "partner",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "sponsor": "finley.e05",
+   "last_sign_in": "2026-12-10",
+   "created": "2025-09-01"
+  },
+  {
+   "id": "partner04",
+   "upn": "partner04_vendor.test#EXT#",
+   "type": "partner",
+   "enabled": true,
+   "mfa": [],
+   "sponsor": "finley.e05",
+   "last_sign_in": "2026-12-10",
+   "created": "2025-09-01"
+  },
+  {
+   "id": "partner05",
+   "upn": "partner05_vendor.test#EXT#",
+   "type": "partner",
+   "enabled": true,
+   "mfa": [
+    "push"
+   ],
+   "sponsor": "peyton.e39",
+   "last_sign_in": "2026-12-10",
+   "created": "2025-09-01"
+  },
+  {
+   "id": "bg-01",
+   "upn": "bg-01@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "mfa": [
+    "fido2"
+   ],
+   "admin_roles": [
+    "Global Administrator"
+   ],
+   "last_sign_in": "2026-06-01",
+   "created": "2022-01-01"
+  },
+  {
+   "id": "bg-02",
+   "upn": "bg-02@example-health.test",
+   "type": "employee",
+   "enabled": true,
+   "mfa": [
+    "fido2"
+   ],
+   "admin_roles": [
+    "Global Administrator"
+   ],
+   "last_sign_in": "2026-06-01",
+   "created": "2022-01-01"
+  }
+ ],
+ "hr": [
+  {
+   "hr_id": "E000",
+   "status": "active"
+  },
+  {
+   "hr_id": "E001",
+   "status": "active"
+  },
+  {
+   "hr_id": "E002",
+   "status": "active"
+  },
+  {
+   "hr_id": "E003",
+   "status": "active"
+  },
+  {
+   "hr_id": "E004",
+   "status": "active"
+  },
+  {
+   "hr_id": "E005",
+   "status": "active"
+  },
+  {
+   "hr_id": "E006",
+   "status": "active"
+  },
+  {
+   "hr_id": "E007",
+   "status": "active"
+  },
+  {
+   "hr_id": "E008",
+   "status": "active"
+  },
+  {
+   "hr_id": "E009",
+   "status": "active"
+  },
+  {
+   "hr_id": "E010",
+   "status": "active"
+  },
+  {
+   "hr_id": "E011",
+   "status": "active"
+  },
+  {
+   "hr_id": "E012",
+   "status": "active"
+  },
+  {
+   "hr_id": "E013",
+   "status": "active"
+  },
+  {
+   "hr_id": "E014",
+   "status": "active"
+  },
+  {
+   "hr_id": "E015",
+   "status": "active"
+  },
+  {
+   "hr_id": "E016",
+   "status": "active"
+  },
+  {
+   "hr_id": "E017",
+   "status": "active"
+  },
+  {
+   "hr_id": "E018",
+   "status": "active"
+  },
+  {
+   "hr_id": "E019",
+   "status": "active"
+  },
+  {
+   "hr_id": "E020",
+   "status": "active"
+  },
+  {
+   "hr_id": "E021",
+   "status": "active"
+  },
+  {
+   "hr_id": "E022",
+   "status": "active"
+  },
+  {
+   "hr_id": "E023",
+   "status": "active"
+  },
+  {
+   "hr_id": "E024",
+   "status": "active"
+  },
+  {
+   "hr_id": "E025",
+   "status": "active"
+  },
+  {
+   "hr_id": "E026",
+   "status": "active"
+  },
+  {
+   "hr_id": "E027",
+   "status": "active"
+  },
+  {
+   "hr_id": "E028",
+   "status": "active"
+  },
+  {
+   "hr_id": "E029",
+   "status": "active"
+  },
+  {
+   "hr_id": "E030",
+   "status": "active"
+  },
+  {
+   "hr_id": "E031",
+   "status": "active"
+  },
+  {
+   "hr_id": "E032",
+   "status": "active"
+  },
+  {
+   "hr_id": "E033",
+   "status": "terminated",
+   "termination_date": "2026-11-30"
+  },
+  {
+   "hr_id": "E034",
+   "status": "active"
+  },
+  {
+   "hr_id": "E035",
+   "status": "active"
+  },
+  {
+   "hr_id": "E036",
+   "status": "active"
+  },
+  {
+   "hr_id": "E037",
+   "status": "active"
+  },
+  {
+   "hr_id": "E038",
+   "status": "active"
+  },
+  {
+   "hr_id": "E039",
+   "status": "terminated",
+   "termination_date": "2026-11-30"
+  }
+ ],
+ "apps": [
+  {
+   "name": "Claims portal",
+   "sso": "saml",
+   "provisioning": "scim",
+   "users": 800,
+   "data": [
+    "phi"
+   ]
+  },
+  {
+   "name": "HR system",
+   "sso": "saml",
+   "provisioning": "scim",
+   "users": 1200,
+   "data": [
+    "pii"
+   ]
+  },
+  {
+   "name": "Expense tool",
+   "sso": "oidc",
+   "provisioning": "manual",
+   "users": 600,
+   "data": [
+    "financial"
+   ]
+  },
+  {
+   "name": "Legacy billing",
+   "sso": "none",
+   "users": 45,
+   "data": [
+    "phi",
+    "financial"
+   ]
+  },
+  {
+   "name": "Vendor file share",
+   "sso": "none",
+   "users": 30,
+   "data": [
+    "confidential"
+   ]
+  },
+  {
+   "name": "Wiki",
+   "sso": "saml",
+   "provisioning": "jit",
+   "users": 1500,
+   "data": [
+    "internal"
+   ],
+   "local_accounts": true
+  },
+  {
+   "name": "Design tool",
+   "sso": "none",
+   "users": 12,
+   "data": [
+    "internal"
+   ]
+  },
+  {
+   "name": "Ticketing",
+   "sso": "oidc",
+   "provisioning": "scim",
+   "users": 1500,
+   "data": [
+    "internal"
+   ]
+  },
+  {
+   "name": "Data warehouse",
+   "sso": "saml",
+   "provisioning": "manual",
+   "users": 90,
+   "data": [
+    "phi"
+   ]
+  }
+ ],
+ "oauth_grants": [
+  {
+   "app": "PDF Signer Pro",
+   "publisher_verified": false,
+   "consent": "user",
+   "scopes": [
+    "Mail.Read",
+    "offline_access"
+   ],
+   "users": 14
+  },
+  {
+   "app": "Calendar Sync",
+   "publisher_verified": true,
+   "consent": "admin",
+   "scopes": [
+    "Calendars.ReadWrite"
+   ],
+   "users": 300
+  },
+  {
+   "app": "Meeting Notes AI",
+   "publisher_verified": true,
+   "consent": "user",
+   "scopes": [
+    "Files.ReadWrite.All",
+    "Mail.Send"
+   ],
+   "users": 41
+  },
+  {
+   "app": "Mind Map",
+   "publisher_verified": false,
+   "consent": "user",
+   "scopes": [
+    "User.Read"
+   ],
+   "users": 3
+  }
+ ],
+ "service_accounts": [
+  {
+   "name": "svc_report",
+   "owner": "jordan.e09",
+   "interactive_login": false,
+   "privileged": false,
+   "password_last_set": "2026-09-01",
+   "last_used": "2026-12-27"
+  },
+  {
+   "name": "svc_etl",
+   "owner": "peyton.e39",
+   "interactive_login": false,
+   "privileged": true,
+   "password_last_set": "2024-02-10",
+   "last_used": "2026-12-27"
+  },
+  {
+   "name": "svc_backup",
+   "owner": null,
+   "interactive_login": true,
+   "privileged": true,
+   "password_last_set": "2023-05-01",
+   "last_used": "2026-12-26"
+  },
+  {
+   "name": "svc_scanner",
+   "owner": "logan.e11",
+   "interactive_login": false,
+   "privileged": false,
+   "password_last_set": "2026-11-01",
+   "last_used": "2026-12-27"
+  },
+  {
+   "name": "svc_print",
+   "owner": "kai.e10",
+   "interactive_login": true,
+   "privileged": false,
+   "password_last_set": "2026-01-03",
+   "last_used": "2026-12-20"
+  }
+ ],
+ "api_keys": [
+  {
+   "id": "key-ci-deploy",
+   "owner": "logan.e11",
+   "created": "2026-11-20",
+   "expires": "2027-02-18",
+   "last_used": "2026-12-27"
+  },
+  {
+   "id": "key-marketing-api",
+   "owner": "harper.e06",
+   "created": "2025-04-02",
+   "expires": null,
+   "last_used": "2026-12-01"
+  },
+  {
+   "id": "key-old-integration",
+   "owner": "devon.e39x",
+   "created": "2024-08-15",
+   "expires": null,
+   "last_used": "2025-11-30"
+  },
+  {
+   "id": "key-vendor-sftp",
+   "owner": "peyton.e39",
+   "created": "2026-06-01",
+   "expires": "2027-06-01",
+   "last_used": "2026-12-26"
+  }
+ ],
+ "conditional_access": [
+  {
+   "name": "Require MFA for all users",
+   "state": "enabled",
+   "users": {
+    "include": [
+     "all"
+    ],
+    "exclude": [
+     "bg-01",
+     "bg-02",
+     "Exec assistants",
+     "guests"
+    ]
+   },
+   "grant": [
+    "mfa"
+   ]
+  },
+  {
+   "name": "Require compliant device for admins",
+   "state": "enabled",
+   "users": {
+    "include": [
+     "admins"
+    ],
+    "exclude": [
+     "bg-01",
+     "bg-02"
+    ]
+   },
+   "grant": [
+    "compliant_device"
+   ]
+  },
+  {
+   "name": "Block legacy authentication",
+   "state": "report_only",
+   "users": {
+    "include": [
+     "all"
+    ]
+   },
+   "conditions": {
+    "client_apps": [
+     "legacy"
+    ]
+   },
+   "grant": [
+    "block"
+   ]
+  },
+  {
+   "name": "Block sign-ins from outside the US",
+   "state": "report_only",
+   "users": {
+    "include": [
+     "all"
+    ]
+   },
+   "grant": [
+    "block"
+   ]
+  }
+ ],
+ "break_glass": [
+  "bg-01",
+  "bg-02"
+ ],
+ "agents": [
+  {
+   "name": "db-health-agent",
+   "state": "deployed",
+   "owner": "jordan.e09",
+   "expires_at": 1813968000.0,
+   "data_classes": [
+    "internal"
+   ],
+   "autonomy": "suggest"
+  },
+  {
+   "name": "ticket-triage-agent",
+   "state": "deployed",
+   "owner": "jordan.e09",
+   "expires_at": 1796083200.0,
+   "data_classes": [
+    "internal",
+    "pii"
+   ],
+   "autonomy": "act_with_approval"
+  },
+  {
+   "name": "report-summarizer",
+   "state": "deployed",
+   "owner": "peyton.e39",
+   "expires_at": null,
+   "data_classes": [
+    "internal",
+    "phi"
+   ],
+   "autonomy": "act"
+  },
+  {
+   "name": "notes-summarizer",
+   "state": "eval_failed",
+   "owner": "harper.e06",
+   "expires_at": null,
+   "data_classes": [
+    "internal"
+   ],
+   "autonomy": "suggest"
+  }
+ ]
+}

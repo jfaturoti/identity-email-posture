@@ -1,0 +1,99 @@
+{
+ "txt": {
+  "example-health.test": [
+   "v=spf1 include:spf.protection.outlook.test include:mktg-mail.test include:tickets-mail.test include:payroll-mail.test include:surveys-mail.test include:old-crm.test ip4:203.0.113.25 ~all",
+   "google-site-verification=abc"
+  ],
+  "spf.protection.outlook.test": [
+   "v=spf1 ip4:203.0.113.0/24 include:spf2.protection.outlook.test -all"
+  ],
+  "spf2.protection.outlook.test": [
+   "v=spf1 ip4:192.0.2.0/24 -all"
+  ],
+  "mktg-mail.test": [
+   "v=spf1 include:_s1.mktg-mail.test include:_s2.mktg-mail.test include:_s3.mktg-mail.test -all"
+  ],
+  "_s1.mktg-mail.test": [
+   "v=spf1 ip4:198.51.100.0/26 -all"
+  ],
+  "_s2.mktg-mail.test": [
+   "v=spf1 ip4:198.51.100.64/26 -all"
+  ],
+  "_s3.mktg-mail.test": [
+   "v=spf1 ip4:198.51.100.128/26 a mx -all"
+  ],
+  "tickets-mail.test": [
+   "v=spf1 ip4:198.51.100.200/29 -all"
+  ],
+  "payroll-mail.test": [
+   "v=spf1 include:_spf.payroll-mail.test -all"
+  ],
+  "_spf.payroll-mail.test": [
+   "v=spf1 ip4:198.18.0.0/24 -all"
+  ],
+  "surveys-mail.test": [
+   "v=spf1 ip4:198.18.1.0/24 -all"
+  ],
+  "_dmarc.example-health.test": [
+   "v=DMARC1; p=none; rua=mailto:reports@dmarc-vendor.test; fo=1"
+  ],
+  "s1._domainkey.example-health.test": [
+   "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx3LvUTSqfDEzkn8i5+Ns8gk/VZNTjp8K6CUu4H6Wn06PBoJiHcTq2Veet1U91Av8Cst9weY8QUDs7QDPUjhpzocJhJryLJnGjDOo9faEyIoKVjmxhUDQnrK1B+hQZDxUHTqSNN2qWzEwsCJp05tGknTGzc4k5QOo0TyrKb3jmoOznEO1IU14scryUfxDtgaTHpmw7rPXwAq1UJ8yWHm/GoPBvozXH40lRcW8wbs9DLmzebOeY/J48NjY4ZN6iqYfbluzl+Di4a7Idj4n6oRQLfRnesZdswu1HYJj7BJx5+v4aoqs5Tjb8EdhVrlUNEGUvT6ut7wuWnAK19K6Jwxh/QIDAQAB"
+  ],
+  "legacy._domainkey.example-health.test": [
+   "v=DKIM1; k=rsa; t=y; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCUS+ljyznOTl9C5gimu0BlOIjCvsoDAVe48f65rJpso160ipqXJDO+xGGMEG6+pJms/gB35fE30ghwvsjsnnH+/SyOnH/AMXQcTUbswkjCvmQTyUZMchgephMURLtI7VpK1ikrJf0K4w/Iu6SxBsEWbbQqpApx2ZAJQeIpZorLsQIDAQAB"
+  ],
+  "_mta-sts.example-health.test": [
+   "v=STSv1; id=20260101"
+  ],
+  "example-careers.test": [
+   "v=spf1 include:ats-mail.test -all"
+  ],
+  "ats-mail.test": [
+   "v=spf1 ip4:198.18.2.0/24 -all"
+  ],
+  "_dmarc.example-careers.test": [
+   "v=DMARC1; p=quarantine; pct=50; rua=mailto:dmarc@example-careers.test"
+  ],
+  "ats._domainkey.example-careers.test": [
+   "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx3LvUTSqfDEzkn8i5+Ns8gk/VZNTjp8K6CUu4H6Wn06PBoJiHcTq2Veet1U91Av8Cst9weY8QUDs7QDPUjhpzocJhJryLJnGjDOo9faEyIoKVjmxhUDQnrK1B+hQZDxUHTqSNN2qWzEwsCJp05tGknTGzc4k5QOo0TyrKb3jmoOznEO1IU14scryUfxDtgaTHpmw7rPXwAq1UJ8yWHm/GoPBvozXH40lRcW8wbs9DLmzebOeY/J48NjY4ZN6iqYfbluzl+Di4a7Idj4n6oRQLfRnesZdswu1HYJj7BJx5+v4aoqs5Tjb8EdhVrlUNEGUvT6ut7wuWnAK19K6Jwxh/QIDAQAB"
+  ],
+  "_mta-sts.example-careers.test": [
+   "v=STSv1; id=20261101"
+  ],
+  "_smtp._tls.example-careers.test": [
+   "v=TLSRPTv1; rua=mailto:tls@example-careers.test"
+  ],
+  "example-health-old.test": [
+   "v=spf1 include:spf.protection.outlook.test ~all"
+  ]
+ },
+ "mx": {
+  "example-health.test": [
+   [
+    10,
+    "mx1.example-health.test"
+   ]
+  ],
+  "example-careers.test": [
+   [
+    10,
+    "mx.example-careers.test"
+   ]
+  ],
+  "example-health-old.test": [
+   [
+    10,
+    "mx1.example-health.test"
+   ]
+  ]
+ },
+ "a": [
+  "mx1.example-health.test",
+  "mktg-mail.test"
+ ],
+ "https": {
+  "https://mta-sts.example-health.test/.well-known/mta-sts.txt": "version: STSv1\nmode: testing\nmx: mx1.example-health.test\nmax_age: 86400\n",
+  "https://mta-sts.example-careers.test/.well-known/mta-sts.txt": "version: STSv1\nmode: enforce\nmx: mx.example-careers.test\nmax_age: 604800\n"
+ }
+}

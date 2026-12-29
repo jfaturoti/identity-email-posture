@@ -1,0 +1,57 @@
+{
+ "domains": [
+  {
+   "name": "example-health.test",
+   "sends_mail": true,
+   "dkim_selectors": [
+    "s1",
+    "legacy",
+    "mktg"
+   ]
+  },
+  {
+   "name": "example-careers.test",
+   "sends_mail": true,
+   "dkim_selectors": [
+    "ats"
+   ]
+  },
+  {
+   "name": "example-health-old.test",
+   "sends_mail": false
+  }
+ ],
+ "known_senders": [
+  {
+   "name": "Corporate mail",
+   "ips": [
+    "203.0.113.0/24",
+    "192.0.2.0/24"
+   ]
+  },
+  {
+   "name": "Marketing platform",
+   "ips": [
+    "198.51.100.0/25"
+   ]
+  },
+  {
+   "name": "Ticketing system",
+   "ips": [
+    "198.51.100.200/29"
+   ]
+  },
+  {
+   "name": "Payroll provider",
+   "ips": [
+    "198.18.0.0/24"
+   ]
+  },
+  {
+   "name": "Applicant tracking",
+   "ips": [
+    "198.18.2.0/24"
+   ]
+  }
+ ]
+}
